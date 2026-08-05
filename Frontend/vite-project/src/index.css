@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+
+/* 1. Pure track ki width ko 5px se badhakar 8px kar dete hain (Yeh ek perfect barik line banayega) */
+::-webkit-scrollbar {
+  width: 8px;     /* Vertical scrollbar ki width */
+  height: 8px;    /* Horizontal scrollbar ki height */
+}
+
+/* 2. Scrollbar track (piche ka background) */
+::-webkit-scrollbar-track {
+  background: #1e1e1e; /* Form ka color dark hai, toh track ko thoda sa light dark ya transparent rakhein */
+  border-radius: 10px;
+}
+
+/* 3. Scrollbar handle (Jo barik line ki tarah dikhega) */
+::-webkit-scrollbar-thumb {
+  background: #f14242;       /* Aapke theme ka bright red color */
+  border: 2px solid #272727; /* 💥 Sabse important trick: Form ke background color ka border dene se line thodi aur sleek aur saaf dikhti hai */
+  border-radius: 10px;
+}
+
+/* 4. Hover karne par line thodi aur bright ho jaye */
+::-webkit-scrollbar-thumb:hover {
+  background: #ff5c5c; 
+}
