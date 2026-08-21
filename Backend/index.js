@@ -25,7 +25,7 @@ app.use(compression()); // JSON response ko compress (Gzip) karke API ko 10x fas
 // 3. Dynamic CORS (Ready for Deployment)
 app.use(
   cors({
-    origin: process.env.FRONTEND_URL || [
+    origin: [
       "http://localhost:5173",
       "http://localhost:5174",
       "https://adityamalik0.github.io"
