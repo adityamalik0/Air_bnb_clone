@@ -18,7 +18,7 @@ const userSchema = new mongoose.Schema({
         type: String,
         required: true
     },
-    listing: [
+    listing: [  // "Aditya ki saari listings kaunsi hain?"
         {
             type: mongoose.Schema.Types.ObjectId,
             ref: "Listing", // Singular aur Exact Model Name
